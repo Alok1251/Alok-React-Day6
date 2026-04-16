@@ -1,6 +1,6 @@
 # 🏦 CBOI Merchant Portal
 
-![CBOI Merchant Portal Banner](./public/banner.png)
+<!-- ![CBOI Merchant Portal Banner](./public/banner.png) -->
 
 A high-performance, secure, and modern merchant portal built for **Central Bank of India**. This application empowers merchants to manage their transactions, QR codes, and soundbox settings with an enterprise-grade interface.
 
